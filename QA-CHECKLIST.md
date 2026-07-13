@@ -1,0 +1,25 @@
+# QA Checklist
+
+- [x] Full quiz path completes
+- [x] Back navigation and answer preservation
+- [x] Refresh/session resume and version mismatch safety
+- [x] Required, multi-select, age, measurement, and email validation
+- [x] Calculation completes without becoming stuck
+- [x] Lead adapter validates and reaches checkout
+- [x] Three offers and invalid-offer fallback
+- [x] Terms and privacy routes
+- [x] Mobile responsive rules at required breakpoint range
+- [x] No horizontal-scroll-inducing fixed content
+- [x] Keyboard focus indicators and 44px+ primary targets
+- [x] Reduced-motion treatment
+- [x] Passing E2E console and page-error checks
+- [x] Production build
+- [x] Source search contains no reference brand/domain traces
+- [ ] Formal Lighthouse and Axe report (not run)
+- [ ] WebKit and Firefox automation (not run)
+- [x] Production deployment and live smoke test
+- [x] Live mouse/browser journey from first question through checkout
+- [x] Live desktop and 390×844 mobile console review
+- [x] Source, build, and live HTML brand-removal audit
+- [x] Short project write-up included in source and deliverables
+- [ ] Real Stripe configuration (intentionally pending)
